@@ -1,0 +1,6 @@
+crop_id,crop,cost_php_per_ha,yield_kg_per_ha,price_php_per_kg,gross_php_per_ha,net_php_per_ha,season_days,Kc_ini,Kc_mid,Kc_end,ETc_mm_dry,Peff_mm_dry_normal,Peff_mm_dry_elnino,net_irr_m3_per_ha_dry_normal,net_irr_m3_per_ha_dry_elnino,Ky,Ky_source,data_year,source_note
+0,White corn,16189,1880,12.95,24352,8162,125,0.30,1.20,0.60,435,335,134,1002,3011,1.25,FAO-66 maize,2019,PSA CoP Palay&Corn 2017-2019 (latest official corn cost-and-returns); yield derived = gross/price
+1,Tomato,267785,13744,28.19,387443,119648,135,0.60,1.15,0.80,497,389,156,1087,3420,1.05,FAO-66 tomato,2021,PSA C&R 2019-2021 Table A
+2,Eggplant,183641,11180,35.32,394878,211220,130,0.60,1.05,0.90,452,362,145,906,3076,1.1,proxy: FAO-66 pepper,2021,PSA C&R 2019-2021 Table A
+3,Sweet potato,42765,6548,21.10,138163,95406,125,0.50,1.15,0.65,466,335,134,1314,3323,1.1,proxy: FAO-66 potato,2021,PSA C&R 2019-2021 Table A
+4,Peanut,44124,1684,41.73,70273,26133,130,0.40,1.15,0.60,449,362,145,876,3047,0.7,FAO-66 groundnut,2021,PSA C&R 2019-2021 Table A
